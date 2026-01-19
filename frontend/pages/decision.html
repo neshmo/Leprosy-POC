@@ -1,0 +1,75 @@
+<div class="form-container">
+    <h2 class="page-title">Clinical Decision Support</h2>
+
+    <div id="errorMessage" class="message message-error hidden"></div>
+
+    <div id="loadingDiv" class="loading-container">
+        <div class="loading-spinner loading"></div>
+        <p>Generating clinical decision support...</p>
+    </div>
+
+    <div id="decisionContent" class="hidden">
+        <!-- Patient Summary -->
+        <div class="result-card">
+            <h3>Patient Summary</h3>
+            <div class="result-item">
+                <span class="result-label">Name:</span>
+                <span class="result-value" id="patientName"></span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Age:</span>
+                <span class="result-value" id="patientAge"></span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Gender:</span>
+                <span class="result-value" id="patientGender"></span>
+            </div>
+        </div>
+
+        <!-- Image Screening Result -->
+        <div class="result-card">
+            <h3>Image Screening Result</h3>
+            <p id="imageResultText"></p>
+        </div>
+
+        <!-- Clinical Findings -->
+        <div class="result-card">
+            <h3>Clinical Findings</h3>
+            <div class="result-item">
+                <span class="result-label">Nerve Involvement:</span>
+                <span class="result-value" id="nerveInvolvement"></span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Sensory Loss:</span>
+                <span class="result-value" id="sensoryLoss"></span>
+            </div>
+            <div class="result-item">
+                <span class="result-label">Slit Skin Smear:</span>
+                <span class="result-value" id="slitSkinSmear"></span>
+            </div>
+        </div>
+
+        <!-- AI Recommendations -->
+        <div class="result-card">
+            <h3>AI-Generated Clinical Recommendations</h3>
+            <div id="aiRecommendations" style="white-space: pre-wrap; line-height: 1.8;"></div>
+        </div>
+
+        <!-- Mandatory Disclaimer -->
+        <div class="disclaimer">
+            ⚠️ IMPORTANT: This system provides clinical decision support only and does not replace professional medical
+            judgment. All recommendations should be reviewed by a qualified healthcare professional before
+            implementation.
+        </div>
+
+        <!-- Actions -->
+        <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+            <button type="button" id="newCaseBtn" class="btn btn-secondary btn-block">
+                Start New Case
+            </button>
+            <button type="button" onclick="window.print()" class="btn btn-secondary btn-block">
+                Print Report
+            </button>
+        </div>
+    </div>
+</div>

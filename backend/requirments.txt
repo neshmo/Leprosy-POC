@@ -1,0 +1,47 @@
+# ----------------------------
+# FastAPI Backend
+# ----------------------------
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# ----------------------------
+# Environment Variables
+# ----------------------------
+python-dotenv
+
+# ----------------------------
+# ML / Computer Vision (YOLOv11)
+# ----------------------------
+torch
+torchvision
+ultralytics
+opencv-python
+Pillow
+numpy
+
+# ----------------------------
+# Gemini LLM (GenAI SDK)
+# ----------------------------
+google-genai
+
+# ----------------------------
+# RAG Dependencies
+# ----------------------------
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+
+# ----------------------------
+# Document Loaders
+# ----------------------------
+pypdf
+
+# ----------------------------
+# Utilities
+# ----------------------------
+requests
+tqdm
+loguru

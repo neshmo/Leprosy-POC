@@ -1,0 +1,49 @@
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Virtual environments (CRITICAL)
+# =========================
+env/
+backend/env/
+venv/
+.venv/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+
+# =========================
+# ML / Models
+# =========================
+*.h5
+*.pt
+*.pth
+*.onnx
+models/
+weights/
+runs/
+
+# =========================
+# Node
+# =========================
+node_modules/
+dist/
+build/
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

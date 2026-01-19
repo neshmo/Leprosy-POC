@@ -1,0 +1,29 @@
+<div class="form-container">
+    <h2 class="page-title">Staff Login</h2>
+
+    <div id="errorMessage" class="message message-error hidden"></div>
+
+    <form id="loginForm">
+        <div class="form-group">
+            <label for="username" class="form-label required">Username</label>
+            <input type="text" id="username" class="form-input" required autocomplete="username"
+                placeholder="Enter your username">
+        </div>
+
+        <div class="form-group">
+            <label for="password" class="form-label required">Password</label>
+            <input type="password" id="password" class="form-input" required autocomplete="current-password"
+                placeholder="Enter your password">
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn btn-primary btn-block">
+            Login
+        </button>
+    </form>
+
+    <div class="message message-info" style="margin-top: 1.5rem;">
+        <strong>Demo Credentials:</strong><br>
+        Username: admin<br>
+        Password: admin
+    </div>
+</div>

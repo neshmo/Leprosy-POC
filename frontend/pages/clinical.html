@@ -1,0 +1,61 @@
+<div class="form-container">
+    <h2 class="page-title">Clinical and Laboratory Findings</h2>
+
+    <div class="message message-info">
+        Please record clinical examination and laboratory test results.
+    </div>
+
+    <div id="errorMessage" class="message message-error hidden"></div>
+
+    <form id="clinicalForm">
+        <div class="form-group">
+            <label class="form-label required">Nerve Involvement</label>
+            <div class="radio-group">
+                <div class="radio-option">
+                    <input type="radio" id="nerve_yes" name="nerve_involvement" value="yes" required>
+                    <label for="nerve_yes">Yes - Nerve thickening or tenderness detected</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="nerve_no" name="nerve_involvement" value="no" required>
+                    <label for="nerve_no">No - No nerve involvement detected</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label required">Sensory Loss</label>
+            <div class="radio-group">
+                <div class="radio-option">
+                    <input type="radio" id="sensory_yes" name="sensory_loss" value="yes" required>
+                    <label for="sensory_yes">Yes - Loss of sensation in affected area</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="sensory_no" name="sensory_loss" value="no" required>
+                    <label for="sensory_no">No - Normal sensation</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label required">Slit Skin Smear Result</label>
+            <div class="radio-group">
+                <div class="radio-option">
+                    <input type="radio" id="smear_positive" name="slit_skin_smear" value="Positive" required>
+                    <label for="smear_positive">Positive - Acid-fast bacilli detected</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="smear_negative" name="slit_skin_smear" value="Negative" required>
+                    <label for="smear_negative">Negative - No acid-fast bacilli detected</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="smear_pending" name="slit_skin_smear" value="Pending" required>
+                    <label for="smear_pending">Pending / Not done</label>
+                </div>
+            </div>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn btn-primary btn-block">
+            Continue to Decision Support
+        </button>
+    </form>
+</div>

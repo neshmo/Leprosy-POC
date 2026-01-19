@@ -1,0 +1,33 @@
+<div class="form-container">
+    <h2 class="page-title">Image Screening</h2>
+
+    <div class="message message-info">
+        Upload a clear image of the affected skin area for AI-based screening.
+    </div>
+
+    <div id="errorMessage" class="message message-error hidden"></div>
+
+    <div class="form-group">
+        <label for="imageFile" class="form-label required">Select Image</label>
+        <input type="file" id="imageFile" class="form-input" accept="image/*" capture="environment">
+    </div>
+
+    <div id="imagePreview" class="image-preview hidden"></div>
+
+    <button type="button" id="uploadBtn" class="btn btn-primary btn-block" disabled>
+        Upload and Analyze
+    </button>
+
+    <div id="resultDiv" class="result-card hidden" style="margin-top: 1.5rem;">
+        <h3>Screening Result</h3>
+        <p id="predictionText" style="font-size: 1.125rem; margin-bottom: 1rem;"></p>
+        <div class="message message-info">
+            <strong>Note:</strong> This is a screening result only, not a diagnosis. Clinical examination and laboratory
+            tests are required for confirmation.
+        </div>
+    </div>
+
+    <button type="button" id="continueBtn" class="btn btn-primary btn-block hidden" style="margin-top: 1rem;">
+        Continue to Clinical Assessment
+    </button>
+</div>

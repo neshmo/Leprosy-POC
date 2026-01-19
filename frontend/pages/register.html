@@ -1,0 +1,77 @@
+<div class="form-container">
+    <h2 class="page-title">Patient Registration</h2>
+
+    <div id="errorMessage" class="message message-error hidden"></div>
+
+    <form id="registerForm">
+        <div class="form-group">
+            <label for="name" class="form-label required">Patient Name</label>
+            <input type="text" id="name" class="form-input" required placeholder="Enter patient's full name">
+        </div>
+
+        <div class="form-group">
+            <label for="age" class="form-label required">Age</label>
+            <input type="number" id="age" class="form-input" required min="0" max="120"
+                placeholder="Enter patient's age">
+        </div>
+
+        <div class="form-group">
+            <label class="form-label required">Gender</label>
+            <div class="radio-group">
+                <div class="radio-option">
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="female" name="gender" value="Female" required>
+                    <label for="female">Female</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="other" name="gender" value="Other" required>
+                    <label for="other">Other</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label class="form-label">Symptoms (select all that apply)</label>
+            <div class="checkbox-group">
+                <div class="checkbox-option">
+                    <input type="checkbox" id="symptom1" name="symptoms" value="Skin patches">
+                    <label for="symptom1">Skin patches or lesions</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="symptom2" name="symptoms" value="Numbness">
+                    <label for="symptom2">Numbness or loss of sensation</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="symptom3" name="symptoms" value="Nerve pain">
+                    <label for="symptom3">Nerve pain or tenderness</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="symptom4" name="symptoms" value="Muscle weakness">
+                    <label for="symptom4">Muscle weakness</label>
+                </div>
+                <div class="checkbox-option">
+                    <input type="checkbox" id="symptom5" name="symptoms" value="Other">
+                    <label for="symptom5">Other symptoms</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="duration" class="form-label required">Duration of Symptoms</label>
+            <select id="duration" class="form-select" required>
+                <option value="">Select duration</option>
+                <option value="Less than 1 month">Less than 1 month</option>
+                <option value="1-3 months">1-3 months</option>
+                <option value="3-6 months">3-6 months</option>
+                <option value="More than 6 months">More than 6 months</option>
+            </select>
+        </div>
+
+        <button type="submit" id="submitBtn" class="btn btn-primary btn-block">
+            Continue
+        </button>
+    </form>
+</div>
